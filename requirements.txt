@@ -1,0 +1,3 @@
+ollama
+prometheus_client
+requests
