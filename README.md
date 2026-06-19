@@ -97,6 +97,11 @@ over HTTP, so either layout works. In this project (see the
 **different computer** from the Pi being profiled, scraping the Pi's
 `:8000/metrics` endpoint over the network.
 
+To get **real-time visuals**, **Grafana Cloud** must also be configured and
+routed with Prometheus: point Grafana Cloud at the Prometheus instance as a data
+source (or have Prometheus remote-write its scraped metrics to Grafana Cloud) so
+the live power gauges can be dashboarded and graphed there in real time.
+
 #### PMIC power rails
 
 `vcgencmd pmic_read_adc` reports voltage and current for the following rails.
